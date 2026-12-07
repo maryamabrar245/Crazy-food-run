@@ -1,0 +1,6 @@
+{
+  "name": "PORTAL RUN",
+  "description": "A fast-paced 3D endless runner game across four portal-linked worlds with coins, power-ups, missions, and unlockable characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
